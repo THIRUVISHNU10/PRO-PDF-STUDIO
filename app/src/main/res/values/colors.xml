@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Pro PDF Studio Premium Light Palette -->
+    <color name="bg_primary">#FFFFFF</color>
+    <color name="bg_secondary">#F5F7FB</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="surface_elevated">#FFFFFF</color>
+    <color name="surface_subtle">#F1F5F9</color>
+
+    <color name="accent_primary">#2563EB</color>
+    <color name="accent_primary_dark">#1D4ED8</color>
+    <color name="accent_secondary">#60A5FA</color>
+    <color name="accent_container">#EFF6FF</color>
+    <color name="accent_container_strong">#DBEAFE</color>
+    <color name="on_accent">#FFFFFF</color>
+
+    <color name="text_primary">#172033</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="text_tertiary">#94A3B8</color>
+
+    <color name="border_default">#E5E7EB</color>
+    <color name="border_subtle">#EEF2F6</color>
+    <color name="border_selected">#2563EB</color>
+
+    <color name="status_success">#16A34A</color>
+    <color name="status_success_bg">#F0FDF4</color>
+    <color name="status_warning">#F59E0B</color>
+    <color name="status_warning_bg">#FFFBEB</color>
+    <color name="status_error">#DC2626</color>
+    <color name="status_error_bg">#FEF2F2</color>
+
+    <!-- Tool Category Soft Tints (Light) -->
+    <color name="tint_blue_bg">#EFF6FF</color>
+    <color name="tint_blue_fg">#2563EB</color>
+    <color name="tint_indigo_bg">#EEF2FF</color>
+    <color name="tint_indigo_fg">#4F46E5</color>
+    <color name="tint_teal_bg">#F0FDFA</color>
+    <color name="tint_teal_fg">#0D9488</color>
+    <color name="tint_green_bg">#F0FDF4</color>
+    <color name="tint_green_fg">#16A34A</color>
+    <color name="tint_amber_bg">#FFFBEB</color>
+    <color name="tint_amber_fg">#D97706</color>
+    <color name="tint_rose_bg">#FFF1F2</color>
+    <color name="tint_rose_fg">#E11D48</color>
+    <color name="tint_purple_bg">#F5F3FF</color>
+    <color name="tint_purple_fg">#7C3AED</color>
+    <color name="tint_slate_bg">#F1F5F9</color>
+    <color name="tint_slate_fg">#334155</color>
+
+    <!-- Viewer / Workspace -->
+    <color name="pdf_page_shadow">#1A0F172A</color>
+    <color name="pdf_canvas_bg">#E8EDF5</color>
+    <color name="scrim_overlay">#660F172A</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+
+    <!-- Nav Bar -->
+    <color name="nav_indicator">#DBEAFE</color>
+    <color name="nav_active">#2563EB</color>
+    <color name="nav_inactive">#64748B</color>
+</resources>

@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pro PDF Studio</string>
+    <string name="welcome_title">Your offline PDF workspace</string>
+    <string name="welcome_subtitle">Edit, organize, convert, and protect PDFs locally on your device.</string>
+    <string name="open_pdf">Open PDF</string>
+    <string name="search_documents_hint">Search recent documents…</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_tools">PDF Tools</string>
+    <string name="nav_recent">Recent Files</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Sections -->
+    <string name="section_tools">PDF Tools</string>
+    <string name="section_recent_docs">Recent Documents</string>
+    <string name="section_recently_edited">Recently Edited</string>
+    <string name="see_all">See all</string>
+    <string name="view_history">History</string>
+
+    <!-- Tools -->
+    <string name="tool_merge">Merge PDF</string>
+    <string name="tool_merge_desc">Combine multiple PDFs into one</string>
+    <string name="tool_split">Split PDF</string>
+    <string name="tool_split_desc">Split by pages or custom ranges</string>
+    <string name="tool_delete">Delete Pages</string>
+    <string name="tool_delete_desc">Remove unwanted pages safely</string>
+    <string name="tool_duplicate">Duplicate Pages</string>
+    <string name="tool_duplicate_desc">Clone pages with copy controls</string>
+    <string name="tool_reorder">Reorder Pages</string>
+    <string name="tool_reorder_desc">Drag and drop page order</string>
+    <string name="tool_rotate">Rotate Pages</string>
+    <string name="tool_rotate_desc">Rotate 90°, 180°, or 270°</string>
+    <string name="tool_compress">Compress PDF</string>
+    <string name="tool_compress_desc">Reduce file size locally</string>
+    <string name="tool_convert">Convert to PDF</string>
+    <string name="tool_convert_desc">Images, TXT, Office &amp; HTML</string>
+    <string name="tool_extract">Extract Pages</string>
+    <string name="tool_extract_desc">Save selected pages as new PDF</string>
+    <string name="tool_pdf_to_images">PDF to Images</string>
+    <string name="tool_pdf_to_images_desc">Export pages as JPG or PNG</string>
+    <string name="tool_watermark">Watermark PDF</string>
+    <string name="tool_watermark_desc">Add text or image watermarks</string>
+    <string name="tool_page_numbers">Add Page Numbers</string>
+    <string name="tool_page_numbers_desc">Number pages automatically</string>
+    <string name="tool_protect">Protect PDF</string>
+    <string name="tool_protect_desc">Encrypt or unlock with password</string>
+    <string name="tool_signature">Digital Signature</string>
+    <string name="tool_signature_desc">Draw &amp; place visual signatures</string>
+    <string name="tool_annotate">PDF Annotation</string>
+    <string name="tool_annotate_desc">Highlight, draw &amp; add comments</string>
+    <string name="tool_crop">Crop PDF</string>
+    <string name="tool_crop_desc">Trim page margins and bounds</string>
+    <string name="tool_insert_blank">Insert Blank Page</string>
+    <string name="tool_insert_blank_desc">Add blank pages at any position</string>
+    <string name="tool_image_to_pdf">Image to PDF</string>
+    <string name="tool_image_to_pdf_desc">Combine photos into a PDF</string>
+    <string name="tool_unlock">Unlock PDF</string>
+    <string name="tool_unlock_desc">Remove password you own</string>
+    <string name="tool_scan">Scan to PDF</string>
+    <string name="tool_scan_desc">Detect, crop, enhance &amp; OCR</string>
+
+    <!-- Scanner -->
+    <string name="scanner_title">Document Scanner</string>
+    <string name="scanner_camera_cta">Scan Using Camera</string>
+    <string name="scanner_gallery_cta">Import Images from Gallery</string>
+    <string name="scanner_continue_cta">Continue Previous Scan</string>
+    <string name="scanner_recent_title">Recent Scans</string>
+    <string name="scanner_ocr_english_note">English / Latin OCR runs 100% offline using the bundled ML Kit model.</string>
+    <string name="scanner_ocr_tamil_note">Tamil OCR is not included in this build because Google ML Kit Text Recognition does not support Tamil script offline.</string>
+
+    <!-- Actions -->
+    <string name="action_save">Save</string>
+    <string name="action_export">Export PDF</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_close">Close</string>
+    <string name="action_share">Share</string>
+    <string name="action_print">Print</string>
+    <string name="action_open">Open</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_duplicate">Duplicate</string>
+    <string name="action_rotate">Rotate</string>
+    <string name="action_reorder">Reorder</string>
+    <string name="action_extract">Extract</string>
+    <string name="action_insert">Insert</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_redo">Redo</string>
+    <string name="action_select_all">Select All</string>
+    <string name="action_deselect_all">Clear</string>
+    <string name="action_preview">Preview</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_apply">Apply</string>
+    <string name="action_add_files">Add Files</string>
+
+    <!-- Signature notice -->
+    <string name="signature_visual_disclaimer">Drawn visual signature: This places your handwritten signature image onto PDF pages. It is not a cryptographic PKCS#7/X.509 certificate-based digital signature.</string>
+
+    <!-- Privacy -->
+    <string name="privacy_offline_title">100% Offline &amp; Private</string>
+    <string name="privacy_offline_body">All PDF editing, merging, splitting, compression, signing, annotation, and conversion run locally on your device. Pro PDF Studio does not upload documents to external servers and does not require an account or internet connection.</string>
+
+    <!-- Empty states -->
+    <string name="empty_recent_title">No recent documents yet</string>
+    <string name="empty_recent_subtitle">Open or create a PDF to see it here.</string>
+</resources>

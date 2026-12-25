@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Clean document page with folded corner -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,24 L62,24 L76,38 L76,82 C76,84.2 74.2,86 72,86 L34,86 C31.8,86 30,84.2 30,82 L30,28 C30,25.8 31.8,24 34,24 Z" />
+    <path
+        android:fillColor="#DBEAFE"
+        android:pathData="M62,24 L62,36 C62,37.1 62.9,38 64,38 L76,38 Z" />
+    <!-- Crisp editing lines & accent bar -->
+    <path
+        android:fillColor="#2563EB"
+        android:pathData="M39,47 L67,47 C68.1,47 69,47.9 69,49 C69,50.1 68.1,51 67,51 L39,51 C37.9,51 37,50.1 37,49 C37,47.9 37.9,47 39,47 Z" />
+    <path
+        android:fillColor="#60A5FA"
+        android:pathData="M39,56 L61,56 C62.1,56 63,56.9 63,58 C63,59.1 62.1,60 61,60 L39,60 C37.9,60 37,59.1 37,58 C37,56.9 37.9,56 39,56 Z" />
+    <!-- Small blue edit badge -->
+    <path
+        android:fillColor="#1D4ED8"
+        android:pathData="M39,67 L54,67 C55.1,67 56,67.9 56,69 L56,75 C56,76.1 55.1,77 54,77 L39,77 C37.9,77 37,76.1 37,75 L37,69 C37,67.9 37.9,67 39,67 Z" />
+    <path
+        android:fillColor="#60A5FA"
+        android:pathData="M65,67 m-6,0 a6,6 0,1 1,12 0 a6,6 0,1 1,-12 0" />
+</vector>
